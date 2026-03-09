@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Elegant Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="form-wrapper">
+        <div class="form-container">
+            <div class="form-header">
+                <h1>Get in Touch</h1>
+                <p>We'd love to hear from you. Fill out the form below and we'll reply shortly.</p>
+            </div>
+            
+            <form id="contactForm" novalidate>
+                <div id="formStatus" class="status-message" aria-live="polite"></div>
+                
+                <div class="input-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Jane Doe" required>
+                    <span class="error-msg" id="nameError"></span>
+                </div>
+                
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+                    <span class="error-msg" id="emailError"></span>
+                </div>
+                
+                <div class="input-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Select a topic</option>
+                        <option value="support">General Support</option>
+                        <option value="sales">Sales Inquiry</option>
+                        <option value="feedback">Feedback</option>
+                    </select>
+                    <span class="error-msg" id="subjectError"></span>
+                </div>
+                
+                <div class="input-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                    <span class="error-msg" id="messageError"></span>
+                </div>
+                
+                <button type="submit" id="submitBtn">
+                    <span>Send Message</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+            </form>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
